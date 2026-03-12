@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entertainment App</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#10141E] font-[Outfit]">
+  <div class="min-h-screen lg:flex">
+    
+    <!-- Sidebar -->
+    <aside class="bg-[#161D2F] flex space-between lg:flex-col items-center w-[96px] p-8 :m-6 rounded-[20px] shrink-0 ">
+      <a href="#">
+        <img src="./imgs/Movie.svg" alt="movie-button" />
+      </a>
+
+      <div class="flex flex-col gap-10 flex-1 mt-16">
+        <a href="#"><img src="./imgs/four-square.svg" alt="square button" /></a>
+        <a href="#"><img src="./imgs/Shape.svg" alt="shape button" /></a>
+        <a href="#"><img src="./imgs/tv-shape-3.svg" alt="tv button" /></a>
+        <a href="#"><img src="./imgs/bookmark.svg" alt="bookmark" /></a>
+      </div>
+
+      <a href="#">
+        <img src="./imgs/picture.svg" alt="avatar picture" />
+      </a>
+    </aside>
+
+    <!-- Main -->
+    <main class="flex flex-col flex-1 min-w-0 pt-10 pl-8">
+      
+      <!-- Search -->
+      <div class="flex items-center gap-6">
+        <img src="./imgs/search.svg" alt="search logo" class="w-6 h-6" />
+
+        <input
+          type="text"
+          placeholder="Search for movies or TV series"
+          class="bg-transparent text-white placeholder-gray-400 focus:outline-none w-[320px]"
+        />
+      </div>
+
+      <!-- Trending -->
+      <section class="mt-10">
+        <h1 class="text-white text-[32px] font-light">Trending</h1>
+
+        <div class="w-full overflow-hidden mt-8">
+          <div class="flex gap-8">
+            <a href="#" class="relative w-[470px] h-[230px] shrink-0">
+              <img src="./imgs/Movie Image.svg" class="w-full h-full object-cover rounded-[8px]" />
+              <div class="absolute bottom-4 left-4 text-white">
+                <p class="text-sm opacity-75 flex items-center gap-3">
+                  2019
+                  <img src="./imgs/Shape.svg" class="w-3 h-3" />
+                  Movie
+                  PG
+                </p>
+                <h3 class="text-xl">Beyond Earth</h3>
+              </div>
+            </a>
+
+            <a href="#" class="relative w-[470px] h-[230px] shrink-0">
+              <img src="./imgs/car-photo.svg" class="w-full h-full object-cover rounded-[8px]" />
+              <div class="absolute bottom-4 left-4 text-white">
+                <p class="text-sm opacity-75 flex items-center gap-3">
+                  2021
+                  <img src="./imgs/Shape.svg" class="w-3 h-3" />
+                  Movie
+                  PG
+                </p>
+                <h3 class="text-xl">Bottom Gear</h3>
+              </div>
+            </a>
+
+            <a href="#" class="relative w-[470px] h-[230px] shrink-0">
+              <img src="./imgs/half-photo.png" class="w-full h-full object-cover rounded-[8px]" />
+              <div class="absolute bottom-4 left-4 text-white">
+                <p class="text-sm opacity-75 flex items-center gap-3">
+                  2021
+                  <img src="./imgs/Shape.svg" class="w-3 h-3" />
+                  Movie
+                  PG
+                </p>
+                <h3 class="text-xl">Bottom Gear</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recommended -->
+      <section class="mt-10 pr-9">
+        <h2 class="text-white text-[32px] font-light">Recommended for you</h2>
+
+         <!-- The Great Lands -->
+        <div class="grid grid-cols-4 gap-x-10 gap-y-8 mt-8">
+          
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/the-great-lands.svg" alt="the-great-lands" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2019
+              <img src="./imgs/Shape.svg" class="w-3 h-3" />
+              Movie
+              <span>PG</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">The Great Lands</h3>
+          </a>
+
+          <!-- The Diary -->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/the-diary.svg" alt="the-diary" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2019
+              <img src="./imgs/tv-shape-3.svg" alt="tv-button" class="w-3 h-3" />
+              Tv Series
+              <span>PG</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">The Diary</h3>
+          </a>
+
+          <!-- Earths Untouched -->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/earths-untouched.svg" alt="earths-untouched" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2017
+              <img src="./imgs/Shape.svg" alt="shape button" class="w-3 h-3" />
+              Movie
+              <span>+18</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">Earths Untouched</h3>
+          </a>
+
+          <!--  No Land Beyond -->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/no-land-beyond.svg" alt="no-land-beyond" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2019
+              <img src="./imgs/Shape.svg" alt="shape button" class="w-3 h-3" />
+              Movie
+              <span>E</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">No Land Beyond</h3>
+          </a>
+
+          <!-- During The Hunt -->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/during-the-hunt.svg" alt="during the hunt img" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2016
+              <img src="./imgs/tv-shape-3.svg" alt="tv button" class="w-3 h-3" />
+              TV Series
+              <span>PG</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">During The Hunt</h3>
+          </a>
+
+         <!--  Autosport The Series-->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/autosport-series.svg" alt="autosport img" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2016
+              <img src="./imgs/Shape.svg" alt="shape button" class="w-3 h-3" />
+              TV Series
+              <span>PG</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">Autosport The Series</h3>
+          </a>
+
+        <!--  Some Answer II -->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/some-answer-II.svg" alt="some-answers img" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2017
+              <img src="./imgs/Shape.svg" alt="shape button" class="w-3 h-3" />
+              Movie
+              <span>E</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">Some Answer II</h3>
+          </a>
+
+        <!--  No Land Beyond -->
+          <a href="#" class="block min-w-0">
+            <div class="relative">
+              <img src="./imgs/below-echo.svg" alt="below-echo img" class="w-full h-[174px] object-cover rounded-[8px]" />
+            </div>
+            <p class="text-white/75 text-sm mt-2 flex items-center gap-2">
+              2019
+              <img src="./imgs/tv-shape-3.svg" alt="tv-series" class="w-3 h-3" />
+              TV Seris
+              <span>PG</span>
+            </p>
+            <h3 class="text-white text-[18px] mt-1">Below Echo</h3>
+          </a>
+
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
